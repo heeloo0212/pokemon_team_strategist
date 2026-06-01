@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宝可梦队伍策略师</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>宝可梦队伍策略师</h1>
+        <p>描述你的对战目标，Agent 会推荐队伍与对策</p>
+      </header>
+
+      <main class="main">
+        <section class="chat-panel">
+          <div id="chat" class="chat"></div>
+          <form id="chat-form" class="chat-form">
+            <textarea
+              id="input"
+              rows="2"
+              placeholder="例如：我要打平衡队，怕岩石系，帮我组 6 只队伍"
+            ></textarea>
+            <div class="actions">
+              <button type="submit" id="send-btn">发送</button>
+              <button type="button" id="reset-btn" class="secondary">重置会话</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="result-panel">
+          <div class="panel-header">
+            <h2>队伍概览</h2>
+          </div>
+          <div id="team" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>宝可梦卡片</h2>
+          </div>
+          <div id="pokemon-cards" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>属性覆盖分析</h2>
+          </div>
+          <div id="coverage" class="cards-wrap"></div>
+          <div id="coverage-insights" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>进化链展示</h2>
+          </div>
+          <div id="evolution-chains" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>对战模拟建议</h2>
+          </div>
+          <div id="battle-simulation" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>属性克制详情</h2>
+          </div>
+          <div id="type-cards" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>招式详情</h2>
+          </div>
+          <div id="move-cards" class="cards-wrap"></div>
+
+          <div class="panel-header">
+            <h2>Agent 调用链路</h2>
+          </div>
+          <div id="trace" class="trace"></div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

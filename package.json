@@ -1,0 +1,22 @@
+{
+  "name": "pokemon_team_strategist",
+  "version": "1.0.0",
+  "description": "宝可梦队伍策略师：OpenRouter Agent + PokeAPI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "pokemon",
+    "openrouter",
+    "agent",
+    "pokeapi"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}
